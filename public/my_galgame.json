@@ -35,7 +35,7 @@
     "title": "Subarashiki Hibi ~Furenzoku Sonzai~",
     "released": "2010-03-26",
     "image": "https://t.vndb.org/cv/17/90017.jpg",
-    "rating": 8.690000000000001,
+    "rating": 8.68,
     "vote": 10,
     "finished": 1702733773
   },
@@ -65,7 +65,7 @@
     "title": "Kami no Ue no Mahoutsukai",
     "released": "2014-12-19",
     "image": "https://t.vndb.org/cv/70/92770.jpg",
-    "rating": 8.190000000000001,
+    "rating": 8.2,
     "vote": 10,
     "finished": 1700806612
   },
@@ -85,7 +85,7 @@
     "title": "Sakura no Toki -Sakura no Mori no Shita o Ayumu-",
     "released": "2023-02-24",
     "image": "https://t.vndb.org/cv/66/79666.jpg",
-    "rating": 8.7,
+    "rating": 8.709999999999999,
     "vote": 10,
     "finished": 1706524984
   },
@@ -225,7 +225,7 @@
     "title": "Hatsuyuki Sakura",
     "released": "2012-02-24",
     "image": "https://t.vndb.org/cv/43/89943.jpg",
-    "rating": 8.01,
+    "rating": 8,
     "vote": 9,
     "finished": 1700806802
   },
@@ -275,7 +275,7 @@
     "title": "Marco to Ginga Ryuu",
     "released": "2020-02-28",
     "image": "https://t.vndb.org/cv/08/78908.jpg",
-    "rating": 7.58,
+    "rating": 7.590000000000001,
     "vote": 9,
     "finished": 1700807690
   },
@@ -325,7 +325,7 @@
     "title": "AMBITIOUS MISSION After Episode 2 Yae & Nijimu & Charl",
     "released": "2023-06-30",
     "image": "https://t.vndb.org/cv/23/70323.jpg",
-    "rating": 7.24,
+    "rating": 7.25,
     "vote": 9,
     "finished": 1727103666
   },
@@ -335,7 +335,7 @@
     "title": "Mahou Shoujo no Majo Saiban",
     "released": "2025-07-18",
     "image": "https://t.vndb.org/cv/34/100334.jpg",
-    "rating": 8,
+    "rating": 7.9799999999999995,
     "vote": 9,
     "finished": 1760953094
   },
@@ -345,9 +345,19 @@
     "title": "Tobenai Chou no Valentine",
     "released": "2026-05-01",
     "image": "https://t.vndb.org/cv/63/142563.jpg",
-    "rating": 7.540000000000001,
+    "rating": 7.45,
     "vote": 9,
     "finished": 1785681369
+  },
+  {
+    "id": "v69295",
+    "url": "https://vndb.org/v69295",
+    "title": "Tensei Maou-sama wa Yuusha ni Katenai! 2",
+    "released": "2026-11-20",
+    "image": "https://t.vndb.org/cv/03/149203.jpg",
+    "rating": 6.5,
+    "vote": 9,
+    "finished": 1795374737
   },
   {
     "id": "v324",
@@ -355,7 +365,7 @@
     "title": "EXTRAVAGANZA ~Mushi Mederu Shoujo~",
     "released": "2006-10-27",
     "image": "https://t.vndb.org/cv/31/108331.jpg",
-    "rating": 8.120000000000001,
+    "rating": 8.11,
     "vote": 8,
     "finished": 1786450001
   },
@@ -395,7 +405,7 @@
     "title": "Irotoridori no Hikari",
     "released": "2012-08-31",
     "image": "https://t.vndb.org/cv/82/88282.jpg",
-    "rating": 8.43,
+    "rating": 8.440000000000001,
     "vote": 8,
     "finished": 1755930262
   },
@@ -415,7 +425,7 @@
     "title": "Tsuki ni Yorisou Otome no Sahou",
     "released": "2012-10-26",
     "image": "https://t.vndb.org/cv/94/79894.jpg",
-    "rating": 7.95,
+    "rating": 7.94,
     "vote": 8,
     "finished": 1700807267
   },
@@ -455,7 +465,7 @@
     "title": "Shoujo Ramune",
     "released": "2015-07-31",
     "image": "https://t.vndb.org/cv/95/48495.jpg",
-    "rating": 7.67,
+    "rating": 7.68,
     "vote": 8,
     "finished": 1748925830
   },
@@ -505,7 +515,7 @@
     "title": "Amatsutsumi",
     "released": "2016-07-29",
     "image": "https://t.vndb.org/cv/31/79031.jpg",
-    "rating": 7.790000000000001,
+    "rating": 7.8,
     "vote": 8,
     "finished": 1707311592
   },
@@ -525,7 +535,7 @@
     "title": "Re: LieF ~Shin'ainaru Anata e~",
     "released": "2016-10-28",
     "image": "https://t.vndb.org/cv/75/79875.jpg",
-    "rating": 7.5,
+    "rating": 7.51,
     "vote": 8,
     "finished": 1772201593
   },
@@ -535,7 +545,7 @@
     "title": "Suisou Ginka no Istoria",
     "released": "2017-03-24",
     "image": "https://t.vndb.org/cv/98/116698.jpg",
-    "rating": 7.76,
+    "rating": 7.7700000000000005,
     "vote": 8,
     "finished": 1700806661
   },
@@ -564,7 +574,7 @@
     "url": "https://vndb.org/v22345",
     "title": "Onii-chan, Asa made Zutto Gyutte Shite!",
     "released": "2018-05-25",
-    "image": "https://t.vndb.org/cv/17/116517.jpg",
+    "image": "https://t.vndb.org/cv/88/92488.jpg",
     "rating": 7.45,
     "vote": 8,
     "finished": 1703316944
@@ -585,7 +595,7 @@
     "title": "ATRI -My Dear Moments-",
     "released": "2020-06-18",
     "image": "https://t.vndb.org/cv/12/76012.jpg",
-    "rating": 7.74,
+    "rating": 7.75,
     "vote": 8,
     "finished": 1700806365
   },
@@ -605,7 +615,7 @@
     "title": "FORTUNE×WORLD ~Bokura ga Game o Tsukuru Riyuu~",
     "released": "2026-10-30",
     "image": "https://t.vndb.org/cv/46/137146.jpg",
-    "rating": 7.56,
+    "rating": 7.6,
     "vote": 8,
     "finished": 1794401162
   },
@@ -615,7 +625,7 @@
     "title": "Tensei Maou-sama wa Yuusha ni Katenai!",
     "released": "2024-11-29",
     "image": "https://t.vndb.org/cv/92/94192.jpg",
-    "rating": 7.12,
+    "rating": 7.15,
     "vote": 8,
     "finished": 1736323176
   },
@@ -625,7 +635,7 @@
     "title": "Yadorishi Otome no Chikai to Mahou",
     "released": "2025-07-25",
     "image": "https://t.vndb.org/cv/35/113635.jpg",
-    "rating": 6.92,
+    "rating": 6.93,
     "vote": 8,
     "finished": 1753950546
   },
@@ -635,7 +645,7 @@
     "title": "Dimension Totsu Lovers!!",
     "released": "2026-04-24",
     "image": "https://t.vndb.org/cv/90/126490.jpg",
-    "rating": 8.27,
+    "rating": 8.24,
     "vote": 8,
     "finished": 1780038544
   },
@@ -655,7 +665,7 @@
     "title": "MinDeaD BlooD ~Shihaisha no Tame no Kyoushikyoku~",
     "released": "2004-06-11",
     "image": "https://t.vndb.org/cv/44/103644.jpg",
-    "rating": 7.659999999999999,
+    "rating": 7.65,
     "vote": 7,
     "finished": 1727103613
   },
@@ -715,7 +725,7 @@
     "title": "Irotoridori no Sekai",
     "released": "2011-07-29",
     "image": "https://t.vndb.org/cv/77/88277.jpg",
-    "rating": 8.09,
+    "rating": 8.08,
     "vote": 7,
     "finished": 1745676624
   },
@@ -745,7 +755,7 @@
     "title": "Hanasaki Work Spring!",
     "released": "2015-03-27",
     "image": "https://t.vndb.org/cv/40/89940.jpg",
-    "rating": 7.790000000000001,
+    "rating": 7.779999999999999,
     "vote": 7,
     "finished": 1700806837
   },
@@ -865,7 +875,7 @@
     "title": "Yamizome Liberator -Yamiochi Yuusha to Ochiru Senki-",
     "released": "2020-11-27",
     "image": "https://t.vndb.org/cv/25/100325.jpg",
-    "rating": 7.06,
+    "rating": 7.08,
     "vote": 7,
     "finished": 1746423189
   },
@@ -885,7 +895,7 @@
     "title": "9-nine- Shinshou",
     "released": "2021-04-23",
     "image": "https://t.vndb.org/cv/59/77159.jpg",
-    "rating": 7.26,
+    "rating": 7.2700000000000005,
     "vote": 7,
     "finished": 1700807104
   },
@@ -895,7 +905,7 @@
     "title": "Neko Para After: La Vraie Famille",
     "released": "2025-06-13",
     "image": "https://t.vndb.org/cv/53/110453.jpg",
-    "rating": 7.06,
+    "rating": 7.05,
     "vote": 7,
     "finished": 1750907095
   },
@@ -935,7 +945,7 @@
     "title": "Select Oblige",
     "released": "2024-07-26",
     "image": "https://t.vndb.org/cv/64/96064.jpg",
-    "rating": 6.81,
+    "rating": 6.8,
     "vote": 7,
     "finished": 1725799339
   },
@@ -955,7 +965,7 @@
     "title": "Haison Shoujo [Ni] ~Kageri Sasou Hime no Hako~",
     "released": "2025-07-25",
     "image": "https://t.vndb.org/cv/30/103430.jpg",
-    "rating": 7.56,
+    "rating": 7.58,
     "vote": 7,
     "finished": 1753493119
   },
@@ -965,7 +975,7 @@
     "title": "Kamisama choose! Sensei Onna no Ko Niatteru Yo!",
     "released": "2025-05-30",
     "image": "https://t.vndb.org/cv/40/109840.jpg",
-    "rating": 6.890000000000001,
+    "rating": 6.87,
     "vote": 7,
     "finished": 1749084355
   },
@@ -975,7 +985,7 @@
     "title": "Katanegai",
     "released": "2025-12-31",
     "image": "https://t.vndb.org/cv/27/107927.jpg",
-    "rating": 5.9399999999999995,
+    "rating": 5.93,
     "vote": 7,
     "finished": 1768571639
   },
@@ -984,7 +994,7 @@
     "url": "https://vndb.org/v61178",
     "title": "Tasogare no Shapeshifter",
     "released": "2026-03-27",
-    "image": "https://t.vndb.org/cv/12/122212.jpg",
+    "image": "https://t.vndb.org/cv/92/127092.jpg",
     "rating": 6.58,
     "vote": 7,
     "finished": 1780215299
@@ -1005,7 +1015,7 @@
     "title": "Osanasugiru Osanazuma",
     "released": "2015-02-20",
     "image": "https://t.vndb.org/cv/20/23320.jpg",
-    "rating": 5.62,
+    "rating": 5.68,
     "vote": 6,
     "finished": 1785333348
   },
@@ -1025,7 +1035,7 @@
     "title": "Karenai Sekai to Owaru Hana",
     "released": "2016-11-25",
     "image": "https://t.vndb.org/cv/82/97082.jpg",
-    "rating": 7.57,
+    "rating": 7.56,
     "vote": 6,
     "finished": 1704457657
   },
@@ -1065,7 +1075,7 @@
     "title": "Mahou Shoujo Shoumou Sensen - DeadΩAegis",
     "released": "2021-03-26",
     "image": "https://t.vndb.org/cv/80/77980.jpg",
-    "rating": 7.31,
+    "rating": 7.290000000000001,
     "vote": 6,
     "finished": 1703165151
   },
@@ -1075,7 +1085,7 @@
     "title": "Fuyukara, Kururu.",
     "released": "2021-09-24",
     "image": "https://t.vndb.org/cv/46/89046.jpg",
-    "rating": 7.37,
+    "rating": 7.359999999999999,
     "vote": 6,
     "finished": 1700806325
   },
@@ -1095,7 +1105,7 @@
     "title": "Futamata Ren'ai",
     "released": "2022-04-28",
     "image": "https://t.vndb.org/cv/64/89064.jpg",
-    "rating": 7.33,
+    "rating": 7.32,
     "vote": 6,
     "finished": 1775484559
   },
@@ -1135,7 +1145,7 @@
     "title": "Yatte mo Derarenai Heya ni Tojikomerareta no de Hikitsuzuki Motto Yaru Hanashi",
     "released": "2025-01-31",
     "image": "https://t.vndb.org/cv/40/99340.jpg",
-    "rating": 6.18,
+    "rating": 6.12,
     "vote": 6,
     "finished": 1741785193
   },
@@ -1155,7 +1165,7 @@
     "title": "Imouto Choukyou Nikki ~Konna Tsundere ga Ore no Imouto na Wakenai!~",
     "released": "2011-08-14",
     "image": "https://t.vndb.org/cv/44/135244.jpg",
-    "rating": 5.35,
+    "rating": 5.36,
     "vote": 5,
     "finished": 1706525019
   },
@@ -1174,8 +1184,8 @@
     "url": "https://vndb.org/v21465",
     "title": "Kizuna Kirameku Koi Iroha",
     "released": "2017-11-24",
-    "image": "https://t.vndb.org/cv/58/95258.jpg",
-    "rating": 7.459999999999999,
+    "image": "https://t.vndb.org/cv/63/95263.jpg",
+    "rating": 7.45,
     "vote": 5,
     "finished": 1700807586
   },
@@ -1205,7 +1215,7 @@
     "title": "Gaman ga Dekinai Doutei Aniki to, Sunao ni Narenai Hankou Imouto",
     "released": "2022-07-24",
     "image": "https://t.vndb.org/cv/58/51458.jpg",
-    "rating": 7.43,
+    "rating": 7.42,
     "vote": 5,
     "finished": 1700807868
   }
